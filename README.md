@@ -1,0 +1,2 @@
+# Botx
+Bot policy
